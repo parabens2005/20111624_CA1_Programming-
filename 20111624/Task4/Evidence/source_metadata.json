@@ -1,0 +1,12 @@
+{
+  "source_url": "https://en.wikipedia.org/wiki/List_of_Dublin_postal_districts",
+  "response_url": "https://en.wikipedia.org/wiki/List_of_Dublin_postal_districts",
+  "retrieved_at_utc": "2026-11-25T18:29:03.311889+00:00",
+  "http_status": 200,
+  "source_mode": "live_http",
+  "sha256": "282ac0fa9b5da69ea28270a5416f2c52401b967f21b54950ac84777344513ed1",
+  "district_count": 22,
+  "csv_row_count": 196,
+  "json_sha256": "a2fa747e3ff25a30b9093fc2bc368ff18a90b74ca9b57b87b395ccd50a17f11c",
+  "csv_sha256": "35a39075503db1dfde4d9ad83a1f6d54003c1150eb5b81b442340ecca8637082"
+}
