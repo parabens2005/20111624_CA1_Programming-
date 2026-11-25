@@ -1,0 +1,8 @@
+PostgreSQL public.library_members columns
+registration_number | uuid | nullable=NO
+full_name | character varying | nullable=NO
+residential_address | character varying | nullable=NO
+contact_number | character varying | nullable=NO
+email | character varying | nullable=NO
+membership_months | smallint | nullable=NO
+registered_at | timestamp with time zone | nullable=NO

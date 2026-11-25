@@ -1,0 +1,5 @@
+ONLINE LIBRARY REGISTRATION
+Full name: Residential address: Contact number: Email address: Membership duration (6 or 12 months): TCP connection established with 127.0.0.1:5000.
+All five registration fields sent to the server.
+Registration saved successfully.
+Your unique registration number: 756e102f-a65f-4ee3-a35b-70af21e65bda

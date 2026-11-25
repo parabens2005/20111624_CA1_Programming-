@@ -1,0 +1,1 @@
+{"status": "error", "message": "The message must contain valid UTF-8 JSON."}

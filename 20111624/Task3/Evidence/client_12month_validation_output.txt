@@ -1,0 +1,9 @@
+ONLINE LIBRARY REGISTRATION
+Full name: Enter between 1 and 120 characters.
+Full name: Residential address: Contact number: Enter 7 to 15 digits; +, spaces, () and - are allowed.
+Contact number: Email address: Enter an email address such as name@example.com.
+Email address: Membership duration (6 or 12 months): Choose 6 or 12 months.
+Membership duration (6 or 12 months): TCP connection established with 127.0.0.1:5000.
+All five registration fields sent to the server.
+Registration saved successfully.
+Your unique registration number: febe6742-f214-40c8-849b-1614e2e9d045

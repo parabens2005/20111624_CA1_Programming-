@@ -1,0 +1,40 @@
+Task 3 real TCP and PostgreSQL integration verification
+PASS: Integration connects to the intended PostgreSQL library_registration database
+PASS: TCP server starts and creates the PostgreSQL table without a manual schema step
+PASS: Actual console client completes a 6-month registration over TCP
+PASS: Client reports the connection and transmission of the required fields
+PASS: Client received a valid canonical UUID registration number
+PASS: Fresh PostgreSQL connection sees all five exact values before any later operation
+PASS: Apostrophe-containing name survives parameterized SQL unchanged
+PASS: Actual console client completes a 12-month registration
+PASS: Client retries blank name, invalid contact, invalid email and invalid duration
+PASS: Client received a valid canonical UUID registration number
+PASS: Fresh PostgreSQL connection sees all five exact values before any later operation
+PASS: Separate valid console registrations receive different UUIDs
+PASS: Server rejects invalid duration with a JSON error
+PASS: Server rejects string duration with a JSON error
+PASS: Server rejects boolean duration with a JSON error
+PASS: Server rejects blank name with a JSON error
+PASS: Server rejects invalid email with a JSON error
+PASS: Server rejects invalid contact with a JSON error
+PASS: Server rejects missing field with a JSON error
+PASS: Server rejects malformed json without crashing
+PASS: Server rejects non utf8 without crashing
+PASS: Server rejects non object without crashing
+PASS: Server rejects oversized without crashing
+PASS: Server rejects deep json without crashing
+PASS: All invalid and malformed requests leave the database row count unchanged
+PASS: Valid UTF-8 JSON sent in three-byte fragments succeeds after all rejected requests
+PASS: Fragmented request receives a valid UUID
+PASS: Fresh PostgreSQL connection sees all five exact values before any later operation
+PASS: All three successful registrations have unique numbers
+PASS: Exactly three successful test registrations are committed
+PASS: Client handles end of console input cleanly
+PASS: Client reports an unavailable server without an unhandled exception
+PASS: Cancelled and refused client runs do not create database records
+PASS: Server remains available after invalid inputs and multiple registrations
+PASS: All successful registrations persist across new database connections
+PASS: Verification stops only its own server process
+
+Result: 36/36 checks passed.
+All records used fictional demonstration details. No existing records were removed or modified.

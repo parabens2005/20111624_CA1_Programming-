@@ -1,0 +1,3 @@
+ONLINE LIBRARY REGISTRATION
+Full name: 
+Registration cancelled: input ended.

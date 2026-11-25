@@ -1,0 +1,31 @@
+PostgreSQL public.library_members
+Actual rows from the integration run
+
+Record 1
+registration_number: 756e102f-a65f-4ee3-a35b-70af21e65bda
+full_name: Aoife O'Connor
+residential_address: 12 Sample Street, Dublin 7
+contact_number: +353 87 123 4567
+email: aoife.oconnor@example.com
+membership_months: 6
+registered_at: 2026-11-25 16:01:41.038517+00:00
+
+Record 2
+registration_number: febe6742-f214-40c8-849b-1614e2e9d045
+full_name: Liam Murphy
+residential_address: 45 Example Avenue, Dublin 8
+contact_number: +353 86 234 5678
+email: liam.murphy@example.com
+membership_months: 12
+registered_at: 2026-11-25 16:01:41.190792+00:00
+
+Record 3
+registration_number: 28116220-5101-42e7-bff4-5b94c5d199b2
+full_name: Niamh Ní Bhriain
+residential_address: 34 Example Road, Dublin 8
+contact_number: +353 85 345 6789
+email: niamh.example@example.com
+membership_months: 6
+registered_at: 2026-11-25 16:01:41.719186+00:00
+
+Rows returned: 3

@@ -1,0 +1,1 @@
+{"status": "error", "message": "Supply exactly the five required registration fields."}

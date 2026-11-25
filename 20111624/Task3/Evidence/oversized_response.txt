@@ -1,0 +1,1 @@
+{"status": "error", "message": "The registration message is too large."}

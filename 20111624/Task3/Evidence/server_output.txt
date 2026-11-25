@@ -1,0 +1,35 @@
+PostgreSQL table library_members is ready.
+TCP server listening on 127.0.0.1:5000. Press Ctrl+C to stop.
+TCP connection established with 127.0.0.1:56883.
+Received and validated all five registration fields.
+Database commit successful. Registration number: 756e102f-a65f-4ee3-a35b-70af21e65bda
+TCP connection established with 127.0.0.1:56886.
+Received and validated all five registration fields.
+Database commit successful. Registration number: febe6742-f214-40c8-849b-1614e2e9d045
+TCP connection established with 127.0.0.1:56890.
+Registration rejected: Membership duration must be 6 or 12 months.
+TCP connection established with 127.0.0.1:56891.
+Registration rejected: Membership duration must be 6 or 12 months.
+TCP connection established with 127.0.0.1:56892.
+Registration rejected: Membership duration must be 6 or 12 months.
+TCP connection established with 127.0.0.1:56893.
+Registration rejected: full_name must contain 1 to 120 characters.
+TCP connection established with 127.0.0.1:56894.
+Registration rejected: Supply an email address such as name@example.com.
+TCP connection established with 127.0.0.1:56895.
+Registration rejected: Contact number must contain 7 to 15 digits and optional +, spaces, () or -.
+TCP connection established with 127.0.0.1:56896.
+Registration rejected: Supply exactly the five required registration fields.
+TCP connection established with 127.0.0.1:56897.
+Registration rejected: The message must contain valid UTF-8 JSON.
+TCP connection established with 127.0.0.1:56898.
+Registration rejected: The message must contain valid UTF-8 JSON.
+TCP connection established with 127.0.0.1:56899.
+Registration rejected: Supply exactly the five required registration fields.
+TCP connection established with 127.0.0.1:56900.
+Registration rejected: The registration message is too large.
+TCP connection established with 127.0.0.1:56901.
+Registration rejected: Supply exactly the five required registration fields.
+TCP connection established with 127.0.0.1:56903.
+Received and validated all five registration fields.
+Database commit successful. Registration number: 28116220-5101-42e7-bff4-5b94c5d199b2
