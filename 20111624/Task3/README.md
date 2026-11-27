@@ -49,5 +49,4 @@ One UTF-8 JSON object followed by a newline is sent per connection. The request 
 
 - Python documentation, **Socket Programming HOWTO**, https://docs.python.org/3/howto/sockets.html (accessed 25 November 2026). Used for TCP sockets, handling partial receives, message framing and connection cleanup.
 - Psycopg documentation, **Basic module usage**, https://www.psycopg.org/psycopg3/docs/basic/usage.html (accessed 25 November 2026). Used for connections, parameterized inserts and transaction contexts.
-- Assignment brief, **B9CY108 - CA_ONE_30% (3).pdf**, page 6. Source of the registration fields, database choices and TCP requirement.
-- OpenAI Codex, this assignment chat, 25 November 2026. Assisted with the design, Python implementation and verification workflow. See the single combined assignment report for all four tasks.
+
