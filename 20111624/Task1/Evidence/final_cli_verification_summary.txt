@@ -1,0 +1,18 @@
+Task 1 final CLI verification
+PASS: cli terminates successfully without runtime errors
+PASS: The menu contains all six required choices
+PASS: Displaying an empty staff collection gives a clear message
+PASS: Doctor, nurse, and administrative objects are added successfully
+PASS: Display All Staff shows the common and specific details of all three objects
+PASS: Each staff type displays its overridden duty through the common Staff interface
+PASS: Lowercase IDs for all three staff types are found; surrounding whitespace is trimmed
+PASS: Searches in an empty collection, for an unknown ID, and for a blank ID return False
+PASS: Blank required input is rejected and the user can re-enter the value
+PASS: A duplicate staff ID with different case and whitespace is rejected
+PASS: An invalid menu choice is handled without terminating the session
+PASS: Menu option 0 exits cleanly
+PASS: eof terminates successfully without runtime errors
+PASS: End of input at the menu terminates without looping
+PASS: partial_add_eof terminates successfully without runtime errors
+PASS: End of input part way through adding staff leaves no partial record
+Result: 16/16 checks passed.

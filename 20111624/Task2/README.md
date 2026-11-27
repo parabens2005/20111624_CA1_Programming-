@@ -27,7 +27,7 @@ Record 20001010 reproduces the assignment example. The other 19 records are fict
 
 `Evidence` contains original console inputs, stdout, build output and a verification summary. Checks cover all 20 records and input handling. `Screenshots` contains browser screenshots displaying exact captured stdout excerpts, rather than native terminal captures.
 
-The report is `../Task2_Report.pdf`. A final combined report for all tasks must remain within the assignment's overall 700-word limit and include the official Electronic Assignment Cover Sheet.
+The single report for all four tasks is `../CA1_Report.pdf`, including an electronic assignment cover sheet. The complete PDF contains 596 extractable words including cover metadata, references and captions. Fresh verification files use the `final_` prefix in `Evidence`.
 
 Repository: https://github.com/parabens2005/20111624_CA1_Programming-
 

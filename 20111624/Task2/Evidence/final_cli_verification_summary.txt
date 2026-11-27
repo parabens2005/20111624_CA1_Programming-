@@ -1,0 +1,21 @@
+Task 2 final CLI verification
+PASS: all_20 terminates successfully without runtime errors
+PASS: The dictionary reports exactly 20 records
+PASS: All 20 unique student IDs retrieve exactly the requested records
+PASS: Every record includes a nonempty student name
+PASS: Every student has the three populated modules specified by the assignment
+PASS: All 60 module results contain marks with stored grade labels
+PASS: Charles Severance's ID, name, marks, and grades exactly match the example
+PASS: The final dictionary record retrieves Ella Doyle and her complete results
+PASS: Option 0 exits after repeated successful lookups
+PASS: edge terminates successfully without runtime errors
+PASS: An unknown student ID returns a clear not-found message
+PASS: A malformed ID is handled without a runtime error
+PASS: Blank input receives a clear message and the session continues
+PASS: Surrounding whitespace is trimmed and invalid lookups do not display another student
+PASS: Option 0 remains available after invalid input
+PASS: exit_only terminates successfully without runtime errors
+PASS: Immediate option 0 exits without displaying a student record
+PASS: eof terminates successfully without runtime errors
+PASS: End of input exits without looping or displaying a student record
+Result: 19/19 checks passed.

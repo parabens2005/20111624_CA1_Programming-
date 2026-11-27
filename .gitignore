@@ -4,3 +4,9 @@
 .vs/
 *.user
 .work/
+.venv/
+.local-postgres/
+.local-postgres.log
+**/__pycache__/
+*.py[cod]
+.env

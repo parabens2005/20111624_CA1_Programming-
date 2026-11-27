@@ -1,0 +1,14 @@
+Task 4 data and pipeline verification
+PASS: All 22 expected D districts, including D6W, are present
+PASS: JSON maps each district directly to a nonempty list of area names
+PASS: D15 reproduces the nine-area JSON example in the brief
+PASS: All 196 CSV rows exactly match the JSON code/name pairs in order
+PASS: No duplicate code/name pairs
+PASS: Saved provenance records a successful live HTTP retrieval
+PASS: JSON bytes match the recorded SHA-256
+PASS: CSV bytes match the recorded SHA-256
+PASS: Reparsing an independently downloaded HTML snapshot reproduces the submitted JSON
+PASS: The program reads the CSV and displays every one of its 196 rows
+
+Result: 10/10 checks passed.
+Source retrieved 25 November 2026; saved-artifact and CSV readback checks performed 27 November 2026.

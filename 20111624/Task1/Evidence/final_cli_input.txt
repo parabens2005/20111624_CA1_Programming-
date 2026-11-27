@@ -1,0 +1,35 @@
+4
+5
+D001
+1
+
+ Aisha Khan 
+ D001 
+Cardiology
+Cardiology
+2
+Liam Murphy
+N001
+Emergency
+Day
+3
+Emma Walsh
+A001
+Reception
+Receptionist
+4
+5
+ d001 
+5
+n001
+5
+a001
+5
+D999
+5
+
+1
+Duplicate Doctor
+ d001 
+9
+0
