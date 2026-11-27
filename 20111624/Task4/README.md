@@ -19,4 +19,3 @@ Sources accessed 25 November 2026:
 - Beautiful Soup documentation: https://www.crummy.com/software/BeautifulSoup/bs4/doc/ — HTML headings, paragraph traversal and text extraction.
 - Requests documentation: https://requests.readthedocs.io/en/latest/user/quickstart/ — HTTP request headers, timeouts and status checks.
 - Python JSON documentation: https://docs.python.org/3/library/json.html and CSV documentation: https://docs.python.org/3/library/csv.html — UTF-8 serialization, quoted CSV fields and reading the generated files.
-- OpenAI Codex, this assignment chat, 25 November 2026 — implementation, verification and evidence preparation; detailed attribution also appears in the single combined report.
