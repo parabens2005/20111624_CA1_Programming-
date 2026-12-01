@@ -11,5 +11,5 @@
 *.py[cod]
 .env
 .gitattributes/
-*.md
-*.sln
+**/*.sln
+**/*.csproj
