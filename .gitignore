@@ -9,6 +9,7 @@
 .local-postgres.log
 **/__pycache__/
 *.py[cod]
+*.bin
 .env
 .gitattributes/
 **/*.sln
