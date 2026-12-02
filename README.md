@@ -46,9 +46,3 @@ python .\20111624\Task4\Que4.py
 ```
 
 See each task's README for detailed setup, options, validation behavior, and evidence.
-
-## Submission and evidence
-
-The [student folder README](20111624/README.md) describes the combined report, evidence, and submission layout. The single report for all four tasks is [CA1_Report.pdf](20111624/CA1_Report.pdf). Task-specific `Evidence` folders contain captured inputs, outputs, and verification results; Tasks 1 and 2 also include screenshots.
-
-Task 3 binary request fixtures (`*.bin`) are excluded from version control. The source and text-based evidence remain documented in the Task 3 folder.
