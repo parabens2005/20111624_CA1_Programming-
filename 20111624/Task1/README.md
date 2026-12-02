@@ -29,13 +29,6 @@ The first test run restores MSTest 4.0.2 from NuGet and requires internet access
 
 Search uses staff ID and returns `true` when found, otherwise `false`. It ignores casing and surrounding whitespace. Staff IDs are unique across all types. Selecting Display All Staff calls each object's overridden details and duty methods through a `Staff` reference.
 
-## Evidence and report
-
-`Screenshots` contains screenshots of captured output from real application and test runs. The screenshots display exact stdout excerpts in a browser for readability; they are not native terminal captures. `Evidence` contains the original input, stdout and MSTest TRX result. Redirected stdin is not echoed in stdout.
-
-The single report for all four tasks is `../CA1_Report.pdf`, including an electronic assignment cover sheet. The complete PDF contains 596 extractable words including cover metadata, references and captions; screenshots show the results. Fresh verification files use the `final_` prefix in `Evidence`.
-
-Repository: https://github.com/parabens2005/20111624_CA1_Programming-
 
 ## Resources and external help
 
