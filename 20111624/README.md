@@ -22,8 +22,3 @@ Run `python Task3/Que3_client.py` in a second terminal. Configure `DATABASE_URL`
 
 Run `python Task4/Que4.py` for the live web-to-JSON-to-CSV-to-terminal pipeline. Supplied output contains 22 districts and 196 code/area pairs. On this prepared computer, the parent workspace's `.venv/Scripts/python.exe` can replace `python`.
 
-## Submission
-
-The student folder contains one PDF report; the earlier separate reports are superseded. No ZIP is created. Review the code, evidence and report, then submit through Moodle's `CA_ONE_(30%)` link. The final Moodle declaration and upload are completed by the student.
-
-Repository: https://github.com/parabens2005/20111624_CA1_Programming-
