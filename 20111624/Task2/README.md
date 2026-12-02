@@ -23,13 +23,6 @@ The project requires the .NET 10 SDK. IDs range from **20001010 to 20001029**. T
 
 Record 20001010 reproduces the assignment example. The other 19 records are fictional. The three named modules from the brief are populated. Its fourth and fifth module columns have no names or results, so no extra subjects are invented. Grades are stored explicitly with marks; a grade-calculation scale is not specified in Task 2. Records are held in memory.
 
-## Evidence and report
-
-`Evidence` contains original console inputs, stdout, build output and a verification summary. Checks cover all 20 records and input handling. `Screenshots` contains browser screenshots displaying exact captured stdout excerpts, rather than native terminal captures.
-
-The single report for all four tasks is `../CA1_Report.pdf`, including an electronic assignment cover sheet. The complete PDF contains 596 extractable words including cover metadata, references and captions. Fresh verification files use the `final_` prefix in `Evidence`.
-
-Repository: https://github.com/parabens2005/20111624_CA1_Programming-
 
 ## Resources and assistance
 
